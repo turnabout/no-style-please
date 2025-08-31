@@ -1,5 +1,7 @@
 # no style, please!
 
+> Mirror of theme "no-style-please", previously at https://github.com/4bcx/no-style-please
+
 A (nearly) no-CSS, fast, minimalist [Zola](https://www.getzola.org/) theme.
 Ported from from [riggraz](https://riggraz.dev/)'s [no style, please! Jekyll theme](https://riggraz.dev/no-style-please/), and I use it for [my site](https://4b.cx/)
 
